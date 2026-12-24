@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c1kcc42s5sp03"]
 
-[ext_resource type="Script" uid="uid://igblbxomo8dm" path="res://csg_sphere_3d.gd" id="1_a202f"]
+[ext_resource type="Script" uid="uid://igblbxomo8dm" path="res://Scripts/csg_sphere_3d.gd" id="1_a202f"]
 
 [node name="Node3D" type="Node3D" unique_id=944640377]
 
